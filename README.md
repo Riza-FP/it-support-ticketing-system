@@ -1,5 +1,9 @@
 # IT Support Ticketing System
 
+<div align="center">
+  <img src="Web Screenshot.png" alt="IT Ticketing System Screenshot" width="100%">
+</div>
+
 A lightweight, modern IT Helpdesk and Ticketing application built with Laravel 11 and Tailwind CSS. This system features a beautiful diagonal-split guest submission form and a secure, single-page admin dashboard for rapid ticket resolution.
 
 ## Features
